@@ -1,0 +1,31 @@
+# stratkit site configuration (keep machine-specific paths out of git / submissions)
+# Copy to `stratkit.toml` at your project root or set STRATKIT_CONFIG=/path/to/stratkit.toml.
+
+[paths]
+# Root containing StratagemDSL-RL, StratagemDSL-MARL, pymarl2 (optional if set individually)
+code_root = ""
+stratagem_dsl_dir = ""
+stratagem_marl_dir = ""
+pymarl2_dir = ""
+sc2_path = ""
+stormlib_path = ""
+
+[envs]
+# Python executables for the two upstream environments (auto-discovered under <code_root>/envs if omitted)
+strat_rl_python = ""
+strat_cli = ""
+sc2te_python = ""
+
+[cluster]
+# Optional multi-user GPU reservation settings for `stratkit exp run`
+host = ""
+gpus = ""
+gpu_reservations_dir = ""
+swanlab_project = ""
+archive_dir = ""
+
+[maps]
+# Optional short names for canonical experiment naming in `stratkit exp check/run`
+# Example:
+# dhls_v1s_summit_siege = "summit"
+# sdjx_m1_zvt_fire = "feint-m1"

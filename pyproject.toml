@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stratkit"
+version = "0.1.0"
+description = "Agent-friendly CLI workbench for StratagemDSL x StarCraft II x MARL"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+yaml = ["PyYAML>=6.0"]
+
+[project.urls]
+Homepage = "https://github.com/Hsch22/stratkit"
+Repository = "https://github.com/Hsch22/stratkit"
+
+[project.scripts]
+stratkit = "stratkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+stratkit = ["SKILL.md"]

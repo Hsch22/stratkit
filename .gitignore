@@ -1,0 +1,27 @@
+# Local site configuration (contains machine-specific paths — never commit)
+stratkit.toml
+
+# Python / packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Runtime & experiment artifacts
+state/
+results/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.icloud
+.vscode/
+.idea/
